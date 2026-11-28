@@ -5,7 +5,7 @@
   "name": "CloudCasino",
   "description": "Casino mit Ingame-Chips für CloudSMP",
   "environment": "*",
-  "entrypoints": { "main": ["de.cloudsmp.casino.CloudCasino"] },
+  "entrypoints": { "main": ["de.cloudsmp.casino.CloudCasino"], "client": ["de.cloudsmp.casino.CasinoClient"] },
   "depends": {
     "fabricloader": ">=0.18.1",
     "minecraft": "1.21.11",
