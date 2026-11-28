@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "cloudcasino",
+  "version": "${version}",
+  "name": "CloudCasino",
+  "description": "Casino mit Ingame-Chips für CloudSMP",
+  "environment": "*",
+  "entrypoints": { "main": ["de.cloudsmp.casino.CloudCasino"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
